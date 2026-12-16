@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.12"
 resolution-markers = [
     "python_full_version >= '3.14'",
@@ -298,9 +298,10 @@ requests = [
 
 [[package]]
 name = "google-cloud-aiplatform"
-version = "1.149.0"
+version = "2.13.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
+    { name = "certifi" },
     { name = "docstring-parser" },
     { name = "google-api-core", extra = ["grpc"] },
     { name = "google-auth" },
@@ -314,9 +315,9 @@ dependencies = [
     { name = "pydantic" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/42/2c/fba4adc56f74c0ee0fbd91a39d414ca2c3588dd8b71f9be8a507015ca886/google_cloud_aiplatform-1.149.0.tar.gz", hash = "sha256:a4d73485bf1d727a9e1bbbd13d08d7031490686bbf7d125eb905c1a6c1559a35", size = 10451466, upload-time = "2026-04-27T23:11:54.513Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/30/76/5e4c60c6991629cc21aa90d21c270a7f0166eab0ed154375cc81c96c8e25/google_cloud_aiplatform-2.13.0.tar.gz", hash = "sha256:1aece1b3a6080aba5f5b266dab39e7f0f8385b465241af3efefb185d76f2f48c", size = 11333802, upload-time = "2026-12-15T23:30:51.108Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/bf/a0/27719ba23967ef62e52a1d54e013e0fc174bdab8dd84fb300bab9bf0d4a3/google_cloud_aiplatform-1.149.0-py2.py3-none-any.whl", hash = "sha256:e6b5299fa5d303e971cb29a19f03fdbb7b1e3b9d2faa3a788ca933341fba2f2e", size = 8570410, upload-time = "2026-04-27T23:11:50.495Z" },
+    { url = "https://files.pythonhosted.org/packages/67/9f/804b47fbc1408d1b258552314312610617d89f4d0a4c03a490dff5fa6cb5/google_cloud_aiplatform-2.13.0-py2.py3-none-any.whl", hash = "sha256:bacb34cf01d6e9b6f38d2e4a9846d4d7c31ab2b163c21dd0e43c5c08ed817114", size = 9451573, upload-time = "2026-12-15T23:30:48.27Z" },
 ]
 
 [[package]]
@@ -918,7 +919,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "genai-reference-shared", editable = "../../shared" },
-    { name = "google-cloud-aiplatform", specifier = "==1.149.0" },
+    { name = "google-cloud-aiplatform", specifier = "==2.13.0" },
 ]
 
 [[package]]
